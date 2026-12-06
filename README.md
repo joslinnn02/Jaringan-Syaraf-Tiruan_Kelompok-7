@@ -1,0 +1,1 @@
+# Jaringan-Syaraf-Tiruan_Kelompok-7
