@@ -147,5 +147,6 @@ Eksperimen menggunakan random seed tetap untuk pemisahan data (`random_state`), 
 
 Kelompok 7 :
 
-**Aditya Firgiawan Barata** 
-**Adam Badiilah Anwar** 
+- **Aditya Firgiawan Barata** 
+
+- **Adam Badiilah Anwar** 
